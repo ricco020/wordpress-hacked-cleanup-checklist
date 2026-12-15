@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WordPress site hacked: a 7-step cleanup checklist</title>
+<meta name="description" content="Seven steps in order when a WordPress site is hacked: contain, back up, find the entry point, clean, rotate every secret, request a Google review, and harden.">
+<style>body{font:17px/1.6 Georgia,serif;max-width:720px;margin:2rem auto;padding:0 1rem;color:#1b1b1b}h1{font-size:1.7rem}li{margin:.6rem 0}a{color:#0b5bd3}footer{margin-top:3rem;font-size:.9rem;color:#555}</style></head>
+<body>
+<h1>WordPress site hacked: the 7-step cleanup checklist</h1>
+<p>Spam pages in Google, redirects to unknown sites, a red browser warning or a login that no longer works: the order of the steps matters more than the tools. Doing step 5 before step 3 is the usual reason a site is reinfected within days.</p>
+<ol>
+<li><strong>Contain.</strong> Put the site in maintenance mode or block public access at the host. Change nothing else yet, you need the evidence.</li>
+<li><strong>Take a full copy as it is.</strong> Files and database, stored offline. This is your reference to find what the attacker changed, not a backup to restore blindly.</li>
+<li><strong>Find the entry point.</strong> Check the access log around the first modified file date. Look for an outdated plugin, a nulled theme, a weak admin password or a leaked FTP login. Compare core files with a fresh WordPress download of the same version.</li>
+<li><strong>Clean.</strong> Reinstall core, plugins and themes from official sources. Search uploads for PHP files (there should be none), and check the database for unknown admin users, injected scripts in posts and options, and rogue scheduled tasks.</li>
+<li><strong>Rotate every secret.</strong> Hosting, FTP/SFTP, database, WordPress salts, every admin and editor password, API keys. Remove users you do not recognise.</li>
+<li><strong>Ask Google to review.</strong> If Search Console shows a security issue or the browser shows a red warning, fix the cause first, then request the review. A review sent before the cleanup is finished is rejected and slows the next one.</li>
+<li><strong>Harden and monitor.</strong> Automatic updates for core and security patches, remove unused plugins, two-factor login for admins, off-site backups tested by a real restore, and an alert on file changes.</li>
+</ol>
+<p>If you would rather hand it over, <a href="https://wpcarerescue.com/en/hacked-site/">Wpcare explains what a professional cleanup involves</a> and what to do right now, and covers the <a href="https://wpcarerescue.com/en/google-warning/">"Deceptive site ahead" warning</a> specifically. I work on Wpcare, so treat that link as a disclosure, not a neutral recommendation.</p>
+<footer>Checklist maintained by the Wpcare team. Corrections welcome through the repository issues.</footer>
+</body></html>
